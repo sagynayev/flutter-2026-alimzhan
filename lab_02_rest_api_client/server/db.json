@@ -1,0 +1,23 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Aruzhan Bek",
+      "email": "aruzhan@example.com",
+      "phone": "+7 701 111 22 33",
+      "company": "Qazaq Tech",
+      "city": "Almaty",
+      "notes": "Flutter meetup"
+    },
+    {
+      "id": "2",
+      "name": "Dias Omar",
+      "email": "dias@example.com",
+      "phone": "+7 702 444 55 66",
+      "company": "Steppe Lab",
+      "city": "Astana",
+      "notes": "Backend developer"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

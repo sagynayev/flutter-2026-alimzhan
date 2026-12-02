@@ -1,0 +1,6 @@
+{
+  "API_HOST": "jsonplaceholder.typicode.com",
+  "CONTACT_BASE": "http://10.0.2.2:3000/",
+  "USE_FAKES": "false",
+  "ENV": "local"
+}
