@@ -1,0 +1,4 @@
+storeFile=/absolute/private/path/to/meal-week-upload.jks
+storePassword=YOUR_STORE_PASSWORD
+keyAlias=meal-week-upload
+keyPassword=YOUR_KEY_PASSWORD

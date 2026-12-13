@@ -1,0 +1,5 @@
+{
+  "ENV": "production-demo",
+  "PLAN_BASE": "https://example.invalid/",
+  "USE_FAKES": "true"
+}
