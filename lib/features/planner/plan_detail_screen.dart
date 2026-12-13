@@ -144,23 +144,7 @@ class _PlanDetailScreenState extends State<PlanDetailScreen> {
                   onPressed: busy ? null : _edit,
                   child: const Text('Edit date or servings'),
                 ),
-                OutlinedButton.icon(
-                  icon: const Icon(Icons.photo_camera_outlined),
-                  label: const Text('Dish photo'),
-                  onPressed: busy
-                      ? null
-                      : () => Navigator.of(context).push<void>(
-                          MaterialPageRoute(
-                            settings: const RouteSettings(
-                              name: AppRoutes.photo,
-                            ),
-                            builder: (_) => PhotoScreen(
-                              photoKey: 'meal-${_meal.id}',
-                              title: 'Dish photo',
-                            ),
-                          ),
-                        ),
-                ),
+                _photoButton(busy),
                 TextButton(
                   onPressed: busy ? null : _delete,
                   child: const Text('Remove meal'),
@@ -169,4 +153,20 @@ class _PlanDetailScreenState extends State<PlanDetailScreen> {
             ),
     );
   }
+
+  Widget _photoButton(bool busy) => OutlinedButton.icon(
+    icon: const Icon(Icons.photo_camera_outlined),
+    label: const Text('Dish photo'),
+    onPressed: busy
+        ? null
+        : () => Navigator.of(context).push<void>(
+            MaterialPageRoute(
+              settings: const RouteSettings(name: AppRoutes.photo),
+              builder: (_) => PhotoScreen(
+                photoKey: 'meal-${_meal.id}',
+                title: 'Dish photo',
+              ),
+            ),
+          ),
+  );
 }
