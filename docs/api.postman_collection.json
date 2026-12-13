@@ -1,0 +1,25 @@
+{
+  "info": {
+    "name": "Meal Week public and mock API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {"key": "recipesBase", "value":"https://www.themealdb.com/api/json/v1/1"},
+    {"key": "plansBase", "value":"http://localhost:3010"},
+    {"key": "recipeId", "value":"52772"}
+  ],
+  "item": [
+    {
+      "name":"TheMealDB — find by ingredient",
+      "request":{"method":"GET","url":"{{recipesBase}}/filter.php?i=chicken_breast"}
+    },
+    {
+      "name":"TheMealDB — recipe details",
+      "request":{"method":"GET","url":"{{recipesBase}}/lookup.php?i={{recipeId}}"}
+    },
+    {
+      "name":"Local collection — list",
+      "request":{"method":"GET","url":"{{plansBase}}/plans"}
+    }
+  ]
+}

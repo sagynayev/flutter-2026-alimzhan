@@ -1,0 +1,5 @@
+{
+  "ENV": "local",
+  "PLAN_BASE": "http://localhost:3010/",
+  "USE_FAKES": "false"
+}
