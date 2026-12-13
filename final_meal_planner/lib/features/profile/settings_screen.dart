@@ -41,21 +41,7 @@ class SettingsScreen extends StatelessWidget {
             title: const Text('Default ingredient'),
             subtitle: Text(model.ingredient),
           ),
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            child: Wrap(
-              spacing: 8,
-              children: [
-                for (final term in ['chicken breast', 'tomato', 'rice'])
-                  ChoiceChip(
-                    label: Text(term),
-                    selected: term == model.ingredient,
-                    onSelected: (_) =>
-                        _run(context, () => model.setIngredient(term)),
-                  ),
-              ],
-            ),
-          ),
+          _ingredientChoices(context, model),
           ListTile(
             leading: const Icon(Icons.person_outline),
             title: const Text('Profile photo'),
@@ -90,4 +76,21 @@ class SettingsScreen extends StatelessWidget {
       ),
     );
   }
+
+  Widget _ingredientChoices(BuildContext context, ProfileModel model) =>
+      Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+        child: Wrap(
+          spacing: 8,
+          children: [
+            for (final term in ['chicken breast', 'tomato', 'rice'])
+              ChoiceChip(
+                label: Text(term),
+                selected: term == model.ingredient,
+                onSelected: (_) =>
+                    _run(context, () => model.setIngredient(term)),
+              ),
+          ],
+        ),
+      );
 }

@@ -2,11 +2,11 @@
 
 **User and goal.** A student picks an ingredient already at home, finds a recipe, and plans meals and shopping for the week.
 
-| Feature | Proposed owner | Main flow |
+| Feature | Owner | Main flow |
 |---|---|---|
-| Recipes | Alimzhan Sagynayev | Search by ingredient, open the recipe, add it to the plan |
-| Planner and shopping | Teammate, name pending | Add, move or remove a meal, mark it cooked, shop for the week's ingredients |
-| Profile and settings | Alimzhan Sagynayev | Sign in, change the theme/default ingredient, take or select a photo |
+| Recipes | Sagynayev Alimzhan | Search by ingredient, open the recipe, add it to the plan |
+| Planner and shopping | Kanalbek Nurdos | Add, move or remove a meal, mark it cooked, shop for the week's ingredients |
+| Profile and settings | Sagynayev Alimzhan | Sign in, change the theme/default ingredient, take or select a photo |
 
 **Screens.** Login (validation and save), recipe search (four list states and stale data), recipe detail (loading/error/detail), weekly plan (four list states), meal form (validation and submit), planned meal detail (read/edit/delete), shopping list (derived items or empty), profile/settings, photo, About.
 

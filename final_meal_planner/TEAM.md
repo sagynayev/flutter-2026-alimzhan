@@ -1,12 +1,17 @@
 # Team
 
-| Area | Proposed owner | Reviewer |
+| Area | Owner | Reviewer |
 |---|---|---|
-| Recipes and recipe tests | Alimzhan Sagynayev | Teammate (name pending) |
-| Planner, shopping and their tests | Teammate (name pending) | Alimzhan Sagynayev |
-| Profile, settings and their tests | Alimzhan Sagynayev | Teammate (name pending) |
-| Core API, environment, transport tests | Alimzhan Sagynayev | Teammate (name pending) |
-| Core storage, shared UI, release and mock backend | Teammate (name pending) | Alimzhan Sagynayev |
+| Recipes, search, catalogue cache and recipe tests | Sagynayev Alimzhan | Kanalbek Nurdos |
+| Planner, shopping, their tests and the mock CRUD backend | Kanalbek Nurdos | Sagynayev Alimzhan |
+| Profile, auth, settings, camera flow and their tests | Sagynayev Alimzhan | Kanalbek Nurdos |
+| Core API, environment, dependency wiring and transport tests | Sagynayev Alimzhan | Kanalbek Nurdos |
+| Core storage, shared UI and Android release | Kanalbek Nurdos | Sagynayev Alimzhan |
+
+## Defence
+
+- **Sagynayev Alimzhan** shows sign-in, recipe search and recipe details. He explains the repository switch, error handling and catalogue cache.
+- **Kanalbek Nurdos** shows creating and editing a meal, the shopping list, and the About screen on Android. He explains the plan repository, the recipe ID join and signing.
 
 ## API URLs
 
@@ -19,8 +24,8 @@ Create a branch per change (for example, `feature/recipe-search`). The other par
 
 ## Contributions
 
-Pending actual partner commits and reviews. Run `git shortlog -sn HEAD` before submission and paste the output here. The requirement is 35% or more for each partner.
+The table assigns ownership for maintenance, review and the defence. Commit authorship is recorded by Git. Before submission, add `git shortlog -sn HEAD` and links to the reviewed pull requests. The requirement is 35% or more for each partner.
 
 ## Decisions
 
-See [decisions](docs/decisions.md). Ownership is proposed until both partners confirm the split.
+See [decisions](docs/decisions.md).
